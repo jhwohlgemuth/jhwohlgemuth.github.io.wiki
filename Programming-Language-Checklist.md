@@ -1,5 +1,3 @@
-Programming Language Checklist
-------------------------------
 > created by [Colin McMillen](http://colinm.org/), [Jason Reed](http://jcreed.org/), and [Elly Jones](http://www.leptoquark.net/~elly/)
 
 **You appear to be advocating a new**...
