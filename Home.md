@@ -2,6 +2,7 @@ I want to...
 ------------
 
  - ...[troubleshoot a failed npm install attempt](#troubleshoot-a-failed-npm-install-attempt)
+ - ...[create an a local cached npm repository in a Docker container](#create-local-cached-npm-repository)
  - ...[Sync Git Forks and Branches](#sync-git-forks-and-branches)
  - ...[Install Windows Credential Helper](#install-windows-credential-helper)
  - ...[Update .gitignore and Remove Files from Repo](#update-gitignore-and-remove-files-from-repo)
@@ -38,6 +39,17 @@ Troubleshoot a failed ```npm install``` Attempt
 
 Clear the cache with ```npm cache clean``` and/or delete ```~\AppData\Roaming\npm\node_modules```
 
+----------------------------------
+Create Local Cached npm Repository
+----------------------------------
+
+**Using [JFrog Artifactory](https://www.jfrog.com/confluence/plugins/servlet/mobile?contentId=46107883#RunningArtifactoryOSS-ArtifactoryOSSDockerImageContents):**
+
+    docker run -d -p 8081:8081 --name jfrog docker.bintray.io/jfrog/artifactory-oss:latest
+
+**Using [Sonatype Nexus3](https://hub.docker.com/r/sonatype/nexus3/):**
+
+    docker run -d -p 8081:8081 --name nexus sonatype/nexus3
 ---------------------------
 Sync Git Forks and Branches
 ---------------------------
