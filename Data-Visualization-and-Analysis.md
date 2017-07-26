@@ -22,6 +22,7 @@
 ## Chart
 > pie, bar, line, area, donut, area, scatter, bubble, radar, etc...
 
+- [MARKVIS](https://markvis.js.org/#/) - Make visualizations in markdown ([markdown-it](https://github.com/markdown-it/markdown-it) plugin)
 - [NVD3](http://nvd3.org/index.html) - _Re-usable charts for [D3.js](http://d3js.org/)_
 - [C3.js](http://c3js.org/) - _[D3](http://d3js.org/)-based reusable chart library_
 - [chartinator](http://chartinator.com/) - _jQuery plugin that transforms data from HTML tables, Google Sheets and js arrays into charts using Google Charts_
