@@ -1,4 +1,4 @@
-##Explore and Discover
+## Explore and Discover
 > Web apps and data sets
 
 - [RAW](http://raw.densitydesign.org/) - _The missing link between spreadsheets and vector graphics_
@@ -19,7 +19,7 @@
   - [Malware Hash Registry](https://www.team-cymru.org/MHR.html) - _Look-up service similar to the Team Cymru IP address to ASN mapping project_
   - [National Software Reference Library](http://www.nsrl.nist.gov/) - _Collection of digital signatures of known, traceable software applications_
 
-##Chart
+## Chart
 > pie, bar, line, area, donut, area, scatter, bubble, radar, etc...
 
 - [NVD3](http://nvd3.org/index.html) - _Re-usable charts for [D3.js](http://d3js.org/)_
@@ -34,7 +34,7 @@
 - [morris.js](https://morrisjs.github.io/morris.js/) - _good-looking charts shouldn't be difficult_
 - [polychart.js](http://www.polychartjs.com/)
 
-##Visualize
+## Visualize
 > graphs, plots, time series, heatmaps, flowcharts, diagrams, etc...
 
 - [Dashing](http://dashing.io/) - _The exceptionally handsome dashboard framework._
@@ -65,7 +65,7 @@
 - [cola.js](http://marvl.infotech.monash.edu/webcola/#) - _Constraint-based layout in the browser_
 - [railroad-diagrams](https://github.com/tabatkins/railroad-diagrams) - _A small JS+SVG library for drawing railroad syntax diagrams_
 
-##Draw
+## Draw
 
 - [D3.js](http://d3js.org/) - _Library for manipulating documents based on data_
 - [Raphaël](http://raphaeljs.com/) - _JavaScript library that should simplify your work with vector graphics on the web_
@@ -75,7 +75,7 @@
 - [SVG.JS](http://svgjs.com/) - _Lightweight library for manipulating and animating SVG_
 - [vega](https://trifacta.github.io/vega/) - _Visualization grammar, a declarative format for creating, saving and sharing visualization designs_
 
-##Map
+## Map
 > Visualizing on a map
 
 - [Cesium](http://cesiumjs.org/) - _JavaScript library for creating 3D globes and 2D maps in a web browser without a plugin_
@@ -93,6 +93,6 @@
 - [TileMill](https://www.mapbox.com/tilemill/) - _Modern map design studio_
 - [Snazzy Maps](https://snazzymaps.com/) - _Free styles for Google maps_
 
-##Analyze
+## Analyze
 - [JSNetworkX](http://felix-kling.de/JSNetworkX/) - _JavaScript implementation of [NetworkX](https://networkx.github.io/)_
 - [jStat](https://jstat.github.io/) - _JavaScript statistical library_
