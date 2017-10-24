@@ -200,7 +200,7 @@ Let **```KEY_NAME```** be the name of your SSH key pair.
 
   - Enter your passphrase twice.
 
-**&#x02713;** Start the ssh-agent with ```eval `ssh-agent -s````
+**&#x02713;** Start the ssh-agent with `eval \`ssh-agent -s\``
 
 **&#x02713;** Add your ssh identity with ```ssh-add ~/.ssh/KEY_NAME```
     
