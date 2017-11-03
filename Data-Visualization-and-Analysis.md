@@ -34,6 +34,7 @@
 - [dc.js](https://dc-js.github.io/dc.js/) - _charting library with native crossfilter support and allowing highly efficient exploration on large multi-dimensional dataset_
 - [morris.js](https://morrisjs.github.io/morris.js/) - _good-looking charts shouldn't be difficult_
 - [polychart.js](http://www.polychartjs.com/)
+- [Frappe Charts](https://frappe.github.io/charts/)
 
 ## Visualize
 > graphs, plots, time series, heatmaps, flowcharts, diagrams, etc...
