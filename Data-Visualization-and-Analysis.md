@@ -35,7 +35,7 @@
 - [morris.js](https://morrisjs.github.io/morris.js/) - _good-looking charts shouldn't be difficult_
 - [polychart.js](http://www.polychartjs.com/)
 - [Frappe Charts](https://frappe.github.io/charts/)
-- [vizard](https://github.com/yieldbot/vizard) - _Clojure(script) charts
+- [vizard](https://github.com/yieldbot/vizard) - _Clojure(script) charts_
 
 ## Visualize
 > graphs, plots, time series, heatmaps, flowcharts, diagrams, etc...
