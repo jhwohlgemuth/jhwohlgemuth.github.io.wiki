@@ -36,6 +36,7 @@
 - [polychart.js](http://www.polychartjs.com/)
 - [Frappe Charts](https://frappe.github.io/charts/)
 - [vizard](https://github.com/yieldbot/vizard) - _Clojure(script) charts_
+- [Python Graph Gallery](https://python-graph-gallery.com/)
 
 ## Visualize
 > graphs, plots, time series, heatmaps, flowcharts, diagrams, etc...
