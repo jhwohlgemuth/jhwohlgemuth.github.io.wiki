@@ -225,8 +225,8 @@ You should something like:
 
 Your end goal is to see something like:
 
-    origin git@USER_NAME:USER_NAME/REPO_NAME.git (fetch)
-    origin git@USER_NAME:USER_NAME/REPO_NAME.git (push)
+    origin git@github.com:USER_NAME/REPO_NAME.git (fetch)
+    origin git@github.com:USER_NAME/REPO_NAME.git (push)
 
 To this end we need to change the remote's URLs:
 
