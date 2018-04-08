@@ -4,7 +4,6 @@ Getting Started
 - [How to Keep up to date on Front-end Technologies](https://uptodate.frontendrescue.org/)
 - [JS Community Leaders (JS "Hall of Fame")](http://bestof.js.org/hof/)
 - [Front-end Hyperpolyglot (a comparison of popular JS frameworks)](http://jeffcarp.github.io/frontend-hyperpolyglot/)
-- [Why Grunt? (written by the guy that made Grunt)](http://benalman.com/news/2012/08/why-grunt/)
 - [Ways to Remove `console.log` Statements](http://elijahmanor.com/grunt-away-those-pesky-console-log-statements/)
 - **JavaScript**
   - [Annotated ECMA5 Specification](https://es5.github.io/)
@@ -82,6 +81,10 @@ Web Tools & Training
   - [CSS Easing Functions](http://easings.net/)
   - [StyleStats](http://www.stylestats.org/) - _An evaluating tool for writing better CSS_
   - [Stylify Me](http://stylifyme.com/) - Gain an overview of a site's style guide
+- **Rust**
+  - [rustlings](https://github.com/carols10cents/rustlings) - Small exercises to get you used to reading and writing Rust code 
+  - [Rust by Example](https://doc.rust-lang.org/stable/rust-by-example/) 
+  - [A Gentle Introduction to Rust](http://stevedonovan.github.io/rust-gentle-intro/)
 - **Security**
   - [XSS Game](https://xss-game.appspot.com) - Learn about XSS vulnerabilities by exploiting them!
   - [CSP Playground](http://www.cspplayground.com/home) - _Content Security Policy_ Playground
