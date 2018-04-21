@@ -12,11 +12,12 @@ User Characterization
 - Professional background
 - Technology aptitude
 
-What do we expect the user to know about computers, web apps, etc…?
--------------------------------------------------------------------
+What do we expect the user to know
+----------------------------------
 - Age / generation
 - Preferred operating system(s)
 - Use cases
+- User experience
 
 Why and how will the app be used?
 ---------------------------------
