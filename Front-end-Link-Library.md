@@ -25,6 +25,7 @@ Getting Started
   - [Client-side Templating Throwdown](https://engineering.linkedin.com/frontend/client-side-templating-throwdown-mustache-handlebars-dustjs-and-more)
   - [HandlebarsJS Template Precompilation](http://handlebarsjs.com/precompilation.html)
 - **HTML5/CSS3**
+  - [CSSTree Syntax Reference](https://csstree.github.io/docs/syntax.html)
   - [cssreference.io](http://cssreference.io/) - A free visual guide to CSS
   - [What Web Can Do Today](https://whatwebcando.today/) - An overview of the device integration HTML5 APIs
   - [WAI-ARIA 1.0 Authoring Practices](http://www.w3.org/TR/wai-aria-practices/#aria_ex)
