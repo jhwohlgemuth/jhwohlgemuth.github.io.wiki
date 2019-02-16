@@ -1,6 +1,7 @@
 ## Explore and Discover
 > Web apps and data sets
 
+- [Kaggle](https://www.kaggle.com/) - Kaggle is the place to do data science projects
 - [RAW](http://raw.densitydesign.org/) - _The missing link between spreadsheets and vector graphics_
 - [DataDeck](http://explorer.okfnlabs.org/doc/about.html) - _In-browser 'workbench' for editing, cleaning, and remixing tabular data_
 - [FLOWINGDATA](http://flowingdata.com/)
