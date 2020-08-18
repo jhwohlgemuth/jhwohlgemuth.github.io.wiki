@@ -1,10 +1,5 @@
 Getting Started
 ---------------
-- [Simplified JavaScript Jargon](https://github.com/HugoGiraudel/SJSJ/blob/master/README.md)
-- [How to Keep up to date on Front-end Technologies](https://uptodate.frontendrescue.org/)
-- [JS Community Leaders (JS "Hall of Fame")](http://bestof.js.org/hof/)
-- [Front-end Hyperpolyglot (a comparison of popular JS frameworks)](http://jeffcarp.github.io/frontend-hyperpolyglot/)
-- [Ways to Remove `console.log` Statements](http://elijahmanor.com/grunt-away-those-pesky-console-log-statements/)
 - **JavaScript**
   - [Annotated ECMA5 Specification](https://es5.github.io/)
   - [You Don't Know JS (book series)](https://github.com/getify/You-Dont-Know-JS)
