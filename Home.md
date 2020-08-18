@@ -77,28 +77,6 @@ The alias above would be run via ```git sync-fork```
 [Fork a repo](https://help.github.com/articles/fork-a-repo/) & 
 [Syncing a fork] (https://help.github.com/articles/syncing-a-fork/)
 
---------------------------------------------
-Update .gitignore and Remove Files From Repo
---------------------------------------------
-
-**&#x02713;** Add a regular expression to ```.gitignore``` file:
-
-    # Ignore SOME_DIR directory
-    /SOME_DIR
-    
-**&#x02713;** Remove the items you want to ignore from Git repo cache:
-
-    $ git rm -r --cached SOME_DIR
-    
-```-r``` tells Git to remove files recursively.
-
-```--cached``` tells Git to only remove files from the index tree (translation: *"your working directory files will not be touched"*).
-
-**&#x02713;** Commit and push:
-
-    $ git commit -m "Started ignoring SOME_DIR"
-    $ git push
-
 ----------------
 Use SSH with Git
 ----------------
