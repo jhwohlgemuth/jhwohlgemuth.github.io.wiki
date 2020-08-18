@@ -1,32 +1,5 @@
 Getting Started
 ---------------
-Web Tools & Training
---------------------
-- **JavaScript**
-  - [JavaScript AST Explorer](http://felix-kling.de/esprima_ast_explorer/)
-  - [JS Code Generator Demo](https://estools.github.io/escodegen/demo/index.html)
-  - [jQuery Source Viewer](http://james.padolsey.com/jquery/)
-- **CSS**
-  - [CSS Specificity Calculator](https://specificity.keegan.st/) - A visual way to understand CSS specificity.
-  - [CSS Deck](http://cssdeck.com/) - _#CSSis {beautiful}_
-  - [TRIDIV](http://tridiv.com/) - _Making 3D in CSS has never been easier._
-  - [CSS Menu Maker](http://cssmenumaker.com/) - _Make awesome menus_ (for **FREE**)
-  - [range.css](http://danielstern.ca/range.css/#/) - _CSS Style generator for range inputs_
-  - [Clippy](http://bennettfeely.com/clippy/) - CSS clip-path maker
-  - [CSS Easing Functions](http://easings.net/)
-  - [StyleStats](http://www.stylestats.org/) - _An evaluating tool for writing better CSS_
-  - [Stylify Me](http://stylifyme.com/) - Gain an overview of a site's style guide
-- **Rust**
-  - [rustlings](https://github.com/carols10cents/rustlings) - Small exercises to get you used to reading and writing Rust code 
-  - [Rust by Example](https://doc.rust-lang.org/stable/rust-by-example/) 
-  - [A Gentle Introduction to Rust](http://stevedonovan.github.io/rust-gentle-intro/)
-- **Security**
-  - [XSS Game](https://xss-game.appspot.com) - Learn about XSS vulnerabilities by exploiting them!
-  - [CSP Playground](http://www.cspplayground.com/home) - _Content Security Policy_ Playground
-  - [SecurityHeaders.io](https://securityheaders.io/) - Assess website security based HTTP response headers
-  - [Everything you need to know about HTTP security headers](https://blog.appcanary.com/2017/http-security-headers.html)
-  - [SSL Decoder](https://ssldecoder.org/)
-  - [virustotal](https://www.virustotal.com/) - Free service that analyzes suspicious files and URLs
 
 Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 ---------
