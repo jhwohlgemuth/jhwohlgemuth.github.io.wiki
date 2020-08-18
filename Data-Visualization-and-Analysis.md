@@ -1,25 +1,3 @@
-## Explore and Discover
-> Web apps and data sets
-
-- [Kaggle](https://www.kaggle.com/) - Kaggle is the place to do data science projects
-- [RAW](http://raw.densitydesign.org/) - _The missing link between spreadsheets and vector graphics_
-- [DataDeck](http://explorer.okfnlabs.org/doc/about.html) - _In-browser 'workbench' for editing, cleaning, and remixing tabular data_
-- [FLOWINGDATA](http://flowingdata.com/)
-- [VISUALOOP](http://visualoop.com/) - _Discover the World's Best Infographics and Data Visualizations!_
-- [DiRT](http://dirtdirectory.org/) - _Registry of digital research tools for scholarly use_
-- [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
-  - [awesome-bigdata](https://github.com/onurakpolat/awesome-bigdata)
-  - [awesome-datascience](https://github.com/okulbilisim/awesome-datascience)
-  - [awesome-public-datasets](https://github.com/caesar0301/awesome-public-datasets)
-  - [awesome-dataengineering](https://github.com/igorbarinov/awesome-data-engineering)
-- **Wikipedia Data**
-  - [KIWIX](http://www.kiwix.org/wiki/Main_Page) - _Enables you to have the whole Wikipedia at hand wherever you go!_
-  - [WikiTaxi](http://www.wikitaxi.org/delphi/doku.php/products/wikitaxi/index) - _Enables you to read, search, and browse Wikipedia offline_
-- **File Hash Repositories**
-  - [OWASP File Hash Repository](https://www.owasp.org/index.php/OWASP_File_Hash_Repository) - _Repository of hashes of files_
-  - [Malware Hash Registry](https://www.team-cymru.org/MHR.html) - _Look-up service similar to the Team Cymru IP address to ASN mapping project_
-  - [National Software Reference Library](http://www.nsrl.nist.gov/) - _Collection of digital signatures of known, traceable software applications_
-
 ## Chart
 > pie, bar, line, area, donut, area, scatter, bubble, radar, etc...
 
