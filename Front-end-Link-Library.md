@@ -16,14 +16,6 @@ Getting Started
   - [Nested Models in Backbone.js](http://www.crittercism.com/blog/nested-attributes-in-backbone-js-models)
   - [Dancing with Marionette (youtube channel)](https://www.youtube.com/channel/UC6dVRPnSACav2AYB5XG7BZw)
   - [ECMAScript Compatibility Table (ES5 vs ES6)](https://kangax.github.io/compat-table/es5/)
-- **RequireJS**
-  - [Patterns for separating RequireJS config from main module](https://github.com/jrburke/requirejs/wiki/Patterns-for-separating-config-from-the-main-module)
-  - [Simplified CommonJS wrapper and AMD define](https://github.com/jrburke/requirejs/wiki/Differences-between-the-simplified-CommonJS-wrapper-and-standard-AMD-define)
-  - [RequireJS AMD "Sugar"](http://requirejs.org/docs/whyamd.html#sugar)
-  - [Parsing JSON files loaded with RequireJS text! plugin while using Karma](https://github.com/karma-runner/karma/issues/740)
-- **Templates**
-  - [Client-side Templating Throwdown](https://engineering.linkedin.com/frontend/client-side-templating-throwdown-mustache-handlebars-dustjs-and-more)
-  - [HandlebarsJS Template Precompilation](http://handlebarsjs.com/precompilation.html)
 - **HTML5/CSS3**
   - [CSSTree Syntax Reference](https://csstree.github.io/docs/syntax.html)
   - [cssreference.io](http://cssreference.io/) - A free visual guide to CSS
@@ -43,9 +35,6 @@ Getting Started
   - [Favicon Cheatsheet](https://github.com/audreyr/favicon-cheat-sheet)
   - [Eric Meyer CSS Reset](http://meyerweb.com/eric/tools/css/reset/)
   - [Sub-Pixel Problems in CSS (JSFiddle Demo)](https://jsfiddle.net/q5BQs/3/)](http://ejohn.org/blog/sub-pixel-problems-in-css/)
-- **Git**
-  - [first aid git](http://firstaidgit.io/#/) - _A searchable collection of the most frequently asked Git questions_
-  - [Interactive Git Cheatsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
 
 Web Tools & Training
 --------------------
