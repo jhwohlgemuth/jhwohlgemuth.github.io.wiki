@@ -13,26 +13,6 @@ I want to...
  - ...[Install WebLogic Server on Windows](#install-weblogic-server-on-windows)
  - ...[install MongoDB locally on a Windows machine](#mongodb-setup-on-windows)
 
-Tips and Tricks
----------------
-&#9733; Read the **[Zen of Python](https://www.python.org/dev/peps/pep-0020/)** by Tim Peters. It is short and worth it.
-> Python is not just a programming *language* it is a programming *philosophy*.
-
-&#9733; Start a HTTP server on port 8080 with ```python -m SimpleHTTPServer 8080```
-> Python must be installed
-
-&#9733; [Cache bust RequireJS](http://requirejs.org/docs/api.html#config-urlArgs) files by adding ```urlArgs: "bust=" + (new Date()).getTime()``` to your ```require.config(...)```
-> **Tip:** Use something like ```"bust=v" + <version>``` for production
-
-&#9733; **[Vagrant](https://www.vagrantup.com/)** stores boxes in ```~/.vagrant.d/boxes``` where ```~/``` is ```C:/Users/<User Name>/``` on Windows
-> See an [example Vagrantfile](https://github.com/jhwohlgemuth/pentest-lab/blob/master/Vagrantfile) and [provisioning shell script](https://github.com/jhwohlgemuth/pentest-lab/blob/master/assets/bin/provision.sh)
-
-&#9733; Resolve the **[Vagrant](https://www.vagrantup.com/)** provisioning error, `stdin: is not a tty`, by adding `config.ssh.shell = "bash -c 'BASH_ENV=/etc/profile exec bash'"` to your `Vagrantfile`
-
-&#9733; Disabled DOM elements **do not fire mouse events**.
-
-&#9733; **[nginx](http://wiki.nginx.org/Main)** is pronounced *"engine x"*
-
 -----------------------------------------------
 Troubleshoot a failed ```npm install``` Attempt
 -----------------------------------------------
