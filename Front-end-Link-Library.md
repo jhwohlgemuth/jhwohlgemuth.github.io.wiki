@@ -54,16 +54,4 @@ Resources [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed
   - [SECURELIST Targeted Cyber Attacks Logbook](https://apt.securelist.com)
   - [threat post](https://threatpost.com/) - The first stop for security news
   - [Kaspersky Cyberthreat Real-time Map](https://cybermap.kaspersky.com/widget/)
-  
-Fun
----
-- [JS NES](https://jsnes.fir.sh/) - JavaScript NES emulator
-- [Frinkiac](https://frinkiac.com/) - Create meme images and animated GIFs from searchable screenshots of any Simpsons episode!
-- [Morbotron](https://morbotron.com/) - Like [Frinkiac](https://frinkiac.com/), but for **Futurama**
-- [Master of all Science](https://masterofallscience.com/) - Like [Morbotron](https://morbotron.com/), but for **Rick & Morty**
-- [cube composer](http://david-peter.de/cube-composer/) - Game that teaches you functional coding concepts
-- [windows93.net](http://www.windows93.net/) - Words can hardly convey...
-- [Lightsaber Escape](https://lightsaber.withgoogle.com/) - *Phone and desktop required*
-- [HelloRun](http://hellorun.helloenjoy.com/)
-- [cubes.io](http://cubes.io/) - _3D cellular automata_
-- [Text to ASCII Art Generator](http://patorjk.com/software/taag/#p=display&f=Graffiti&t=Type%20Something%20)
+ 
