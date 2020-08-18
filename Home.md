@@ -5,7 +5,6 @@ I want to...
  - ...[create an a local cached npm repository in a Docker container](#create-local-cached-npm-repository)
  - ...[Sync Git Forks and Branches](#sync-git-forks-and-branches)
  - ...[Use SSH with Git](#use-ssh-with-git)
- - ...[Use Multiple SSH key pairs with Github](#use-multiple-ssh-key-pairs-with-github)
  - ...[Install WebLogic Server on Windows](#install-weblogic-server-on-windows)
 
 ---------------------------
@@ -134,43 +133,6 @@ To this end we need to change the remote's URLs:
 Test SSH connection:
 
     ssh -T git@github.com
-
---------------------------------------
-Use Multiple SSH key pairs with Github
---------------------------------------
-
-To use multiple SSH key pairs, you will need to create a config file in the .ssh directory that can tell the software which credential to use for which account.
-
-**&#x02713;** Open a Git bash and create a config file:
-
-    $ cd ~/.ssh/
-    $ touch config
-
-> The idea of the config file is that you can set aliases for your SSH accounts and specify which domains the aliases apply to.
-
-**Example ```~/.ssh/config``` File**
-
-    #Settings for first account
-    Host SSH_ALIAS_ONE
-	    Hostname github.com
-	    User git
-	    IdentityFile ~/.ssh/KEY_NAME_ONE
-
-    #Settings for second account
-    Host SSH_ALIAS_TWO
-	    Hostname github.com
-	    User git
-	    IdentityFile ~/.ssh/NAME_TWO
-
-    #Default settings
-    Host github.com
-	    Hostname github.com
-	    User git
-	    IdentityFile ~/.ssh/id_rsa
-
-**&#x02713;** Test your SSH connection with ```$ ssh -T SSH_ALIAS_ONE```
-
-> If you use the standard domain, ```git@github.com```, the default SSH key will be used.
 
 ----------------------------------
 Install WebLogic Server on Windows
