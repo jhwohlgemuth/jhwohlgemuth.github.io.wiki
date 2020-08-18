@@ -4,14 +4,9 @@ I want to...
  - ...[troubleshoot a failed npm install attempt](#troubleshoot-a-failed-npm-install-attempt)
  - ...[create an a local cached npm repository in a Docker container](#create-local-cached-npm-repository)
  - ...[Sync Git Forks and Branches](#sync-git-forks-and-branches)
- - ...[Install Windows Credential Helper](#install-windows-credential-helper)
- - ...[Update .gitignore and Remove Files from Repo](#update-gitignore-and-remove-files-from-repo)
- - ...[Use git/nvm/npm/apm without SSL](#use-gitnvmnpmapm-without-ssl)
  - ...[Use SSH with Git](#use-ssh-with-git)
  - ...[Use Multiple SSH key pairs with Github](#use-multiple-ssh-key-pairs-with-github)
- - ...[upload a python module to PYPI](#upload-python-module-to-pypi)
  - ...[Install WebLogic Server on Windows](#install-weblogic-server-on-windows)
- - ...[install MongoDB locally on a Windows machine](#mongodb-setup-on-windows)
 
 ---------------------------
 Sync Git Forks and Branches
@@ -82,18 +77,6 @@ The alias above would be run via ```git sync-fork```
 [Fork a repo](https://help.github.com/articles/fork-a-repo/) & 
 [Syncing a fork] (https://help.github.com/articles/syncing-a-fork/)
 
----------------------------------
-Install Windows Credential Helper
----------------------------------
-
-If you plan to use Git without ssh, but you do not want to have to enter your password every time you push/pull:
-
-**&#x02713;** Download and Install [Windows Credential Store for Git](https://gitcredentialstore.codeplex.com/)
-
-**&#x02713;** Open a Git bash
-
-**&#x02713;** Set global config variable for the credential helper: ```$ git config --global credential.helper cache```
-
 --------------------------------------------
 Update .gitignore and Remove Files From Repo
 --------------------------------------------
@@ -115,30 +98,6 @@ Update .gitignore and Remove Files From Repo
 
     $ git commit -m "Started ignoring SOME_DIR"
     $ git push
-
---------------------------
-Use [git](https://git-scm.com/)/[nvm](https://github.com/creationix/nvm)/[npm](https://github.com/npm/npm)/[apm](https://github.com/atom/apm) without SSL
---------------------------
-
-> ```CERT_UNTRUSTED``` error when using npm
-
-**git**:
-
-    $ git config --global http.sslVerify false
-    $ git config --global url.https://.insteadOf git://
-
-**nvm**:
-
-    $ export NVM_NODEJS_ORG_MIRROR=http://nodejs.org/dist
-
-**npm**:
-
-    $ npm config set strict-ssl=false
-    $ npm config set ca null
-
-**apm**:
-
-    $ echo "strict-ssl = false" >> ~/.atom/.apmrc
 
 ----------------
 Use SSH with Git
@@ -235,57 +194,6 @@ To use multiple SSH key pairs, you will need to create a config file in the .ssh
 
 > If you use the standard domain, ```git@github.com```, the default SSH key will be used.
 
-------------------------------------------------------------
-Upload Python Module to [PYPI](https://pypi.python.org/pypi)
-------------------------------------------------------------
-
-**&#x02713;** Create [PYPI](https://pypi.python.org/pypi) account
-
-**&#x02713;** Create a ```setup.py``` file
-
-> ```setup.py``` contains metadata about your module and controls the install process.  See an [example](https://github.com/jhwohlgemuth/Win7ools/blob/master/setup.py)
-
-**&#x02713;** Create a ```README.rst``` file
- 
-> ```README.rst``` will become the page for your module displayed on [PYPI](https://pypi.python.org/pypi).  See an [example](https://raw.githubusercontent.com/jhwohlgemuth/Win7ools/master/README.rst)
-
-**&#x02713;** Create ```.pypirc``` and place it in ```~/``` (```C:/Users/<User Name>/``` on Windows):
-
-> ```
-[distutils]
-index-servers =
-    pypi
-
-> [pypi]
-username:<your PYPI username>
-password:<your PYPI password>
-```
-
-**&#x02713;** Open a command prompt and set ```HOME``` variable with ```set HOME=C:/Users/<User Name>/```
-
-**&#x02713;** Open a command prompt and navigate to root directory of ```setup.py```
-
-**&#x02713;** Type ```python setup.py register sdist bdist_egg upload -r pypi```, press ```enter```.
-
-**Test Module Upload Success**
-
-**&#x02713;** Open a command prompt and type ```pip install <module name>```, press enter.
-
-**&#x02713;** After python has started, type ``` import <module name>```
-
-> If you do not see any errors, there is a good chance you were successful.
-
-**Future Module Updates**
-
-When you improve your module and want to share its wonder with the world...
-
- - Update the module version in ```setup.py```. See the [Sematic Versioning](http://semver.org/) website for how to version software.
- - Open a command prompt and set ```HOME``` variable with ```set HOME=C:/Users/<User Name>/```
- - Open a command prompt and navigate to root directory of ```setup.py```
- - Open a command prompt and type ```python setup.py sdist bdist_egg upload -r pypi```
-
-> If you do not see any errors, there is a good chance you were successful.
-
 ----------------------------------
 Install WebLogic Server on Windows
 ----------------------------------
@@ -334,31 +242,3 @@ cd C:\path\to\mydomain
 
 > **Tip:** You can set the Domain name and Server name with ```Dweblogic.Domain``` and  ```Dweblogic.Name``` flags,
 respectively.
-
-------------------------
-MongoDB Setup on Windows
-------------------------
-
-**&#x02713;** [Download](http://www.mongodb.org/downloads) Windows version of MongoDB
-
-**&#x02713;** Unzip to ```C:/path/to/mongodb/```
-
-**&#x02713;** Create ```C:/data/db```
- 
-
-**Start MongoDB Server:**
- 
-**&#x02713;** Open a command prompt in ```C:/path/to/mongodb/bin```
-
-**&#x02713;** Run ```mongod```
- 
-
-> ```C:/data/db``` is the default location for MongoDB data file storage.  Without it, mongo will not work.  Its location can be changed at runtime with ```mongod --dbpath /path/to/data```.
-
-**Once a MongoDB server is running...**
-
-**&#x02713;** Open a command prompt in ```C:/path/to/mongodb/bin```
-
-**&#x02713;** Run ```mongo```
-
-> You are now using a MongoDB terminal running on a MongoDB server.  Type ```help``` for help.
