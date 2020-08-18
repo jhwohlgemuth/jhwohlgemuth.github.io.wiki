@@ -1,25 +1,5 @@
 Getting Started
 ---------------
-- **HTML5/CSS3**
-  - [CSSTree Syntax Reference](https://csstree.github.io/docs/syntax.html)
-  - [cssreference.io](http://cssreference.io/) - A free visual guide to CSS
-  - [What Web Can Do Today](https://whatwebcando.today/) - An overview of the device integration HTML5 APIs
-  - [WAI-ARIA 1.0 Authoring Practices](http://www.w3.org/TR/wai-aria-practices/#aria_ex)
-  - [Web Accessibility Basics](http://accessibility.parseapp.com/) - Hands on tutorial from facebook
-  - [The Accessibility Cheatsheet](https://bitsofco.de/the-accessibility-cheatsheet/?utm_source=frontendfocus&utm_medium=email)
-  - [HTML Vocabulary](http://apps.workflower.fi/vocabs/html/en)
-  - [CSS Vocabulary](http://apps.workflower.fi/vocabs/css/en)
-  - [CSS Guidelines](http://cssguidelin.es/#css-selectors)
-  - [Flex visual cheatsheet](http://flexbox.malven.co/)
-  - [CSS Triggers](https://csstriggers.com/) - A reference for the render impact of mutating CSS properties
-  - [Better Dropdown Menus](https://css-tricks.com/dropdown-menus-with-more-forgiving-mouse-movement-paths/)
-  - [CSS Pro Tips](https://github.com/AllThingsSmitty/css-protips?utm_campaign=Front+End+Dev+Weekly&utm_medium=email&utm_source=Front_End_Dev_Weekly_81)
-  - [CSS-only Dropdowns with the Checkbox Hack](http://tutorialzine.com/2015/08/quick-tip-css-only-dropdowns-with-the-checkbox-hack/)
-  - [Everything you always wanted to know about touch icons](https://mathiasbynens.be/notes/touch-icons) - “Touch icons” are the favicons of mobile devices and tablets.
-  - [Favicon Cheatsheet](https://github.com/audreyr/favicon-cheat-sheet)
-  - [Eric Meyer CSS Reset](http://meyerweb.com/eric/tools/css/reset/)
-  - [Sub-Pixel Problems in CSS (JSFiddle Demo)](https://jsfiddle.net/q5BQs/3/)](http://ejohn.org/blog/sub-pixel-problems-in-css/)
-
 Web Tools & Training
 --------------------
 - Bookmarklets:
