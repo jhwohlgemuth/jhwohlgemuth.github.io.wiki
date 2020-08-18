@@ -1,16 +1,5 @@
 Getting Started
 ---------------
-- **JavaScript**
-  - [Annotated ECMA5 Specification](https://es5.github.io/)
-  - [You Don't Know JS (book series)](https://github.com/getify/You-Dont-Know-JS)
-  - [Mostly Adequate Guide to Functional Programming in JavaScript](https://drboolean.gitbooks.io/mostly-adequate-guide/content/)
-  - [True Hash Maps in JavaScript](http://ryanmorr.com/true-hash-maps-in-javascript/)
-  - [JS Promises Article (with code examples)](http://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html)
-  - [bestof.js.org](http://bestof.js.org/#/home)
-  - [JavaScript MVC (A LIST APART Article)](http://alistapart.com/article/javascript-mvc)
-  - [Nested Models in Backbone.js](http://www.crittercism.com/blog/nested-attributes-in-backbone-js-models)
-  - [Dancing with Marionette (youtube channel)](https://www.youtube.com/channel/UC6dVRPnSACav2AYB5XG7BZw)
-  - [ECMAScript Compatibility Table (ES5 vs ES6)](https://kangax.github.io/compat-table/es5/)
 - **HTML5/CSS3**
   - [CSSTree Syntax Reference](https://csstree.github.io/docs/syntax.html)
   - [cssreference.io](http://cssreference.io/) - A free visual guide to CSS
